@@ -1,0 +1,13 @@
+{
+  "name": "whatsappbiz-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp auto-reply bot for Nigerian SMBs — takes orders, books appointments, answers FAQs 24/7",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["whatsapp", "bot", "automation", "nigeria", "saas", "business"],
+  "author": "Muhammad Aminu Musa (@mamuaminu)",
+  "license": "MIT"
+}
